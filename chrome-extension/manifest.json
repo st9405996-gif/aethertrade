@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "AETHER Trade Assistant",
+  "version": "1.0.0",
+  "description": "A practical quick-reference for trade and logistics operations, with links to AETHER-TRADE resources.",
+  "action": {
+    "default_title": "AETHER Trade Assistant",
+    "default_popup": "popup.html"
+  }
+}
