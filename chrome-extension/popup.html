@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AETHER Trade Assistant</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="top">
+      <div class="brand-mark">A</div>
+      <div>
+        <p class="eyebrow">AETHER-TRADE</p>
+        <h1>Trade Assistant</h1>
+        <p class="subhead">A quick operational checklist</p>
+      </div>
+    </header>
+
+    <section class="panel">
+      <div class="section-heading">
+        <h2>Document set review</h2>
+        <span id="progress-label" class="progress-label">0 / 6</span>
+      </div>
+      <div class="progress-track"><div id="progress-fill" class="progress-fill"></div></div>
+      <p class="hint">Use this as a starting point. Confirm requirements with your broker, carrier and applicable authorities.</p>
+      <ul id="checklist" class="checklist">
+        <li><label><input type="checkbox"><span>Commercial invoice is present and readable</span></label></li>
+        <li><label><input type="checkbox"><span>Packing list is present and readable</span></label></li>
+        <li><label><input type="checkbox"><span>Seller, buyer and shipment references are consistent</span></label></li>
+        <li><label><input type="checkbox"><span>Goods descriptions and quantities are cross-checked</span></label></li>
+        <li><label><input type="checkbox"><span>Weights, packages and units are reviewed</span></label></li>
+        <li><label><input type="checkbox"><span>Transport document details are reviewed</span></label></li>
+      </ul>
+      <button id="reset-button" class="reset-button" type="button">Reset checklist</button>
+    </section>
+
+    <section class="links">
+      <h2>AETHER-TRADE resources</h2>
+      <a href="https://aethertrade.cloud/document-intake" target="_blank" rel="noreferrer">Trade document intake <span>↗</span></a>
+      <a href="https://aethertrade.cloud/shipment-follow-up" target="_blank" rel="noreferrer">Shipment follow-up <span>↗</span></a>
+      <a href="https://aethertrade.cloud/automations" target="_blank" rel="noreferrer">Automation catalogue <span>↗</span></a>
+      <a href="https://aethertrade.cloud/request-demo" target="_blank" rel="noreferrer">Request an operations audit <span>↗</span></a>
+    </section>
+
+    <footer>
+      <span>Independent quick-reference tool</span>
+      <a href="https://aethertrade.cloud" target="_blank" rel="noreferrer">aethertrade.cloud</a>
+    </footer>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
